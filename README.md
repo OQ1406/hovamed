@@ -1,5 +1,5 @@
 # HOVA MED · Worker thử
 
-Nhánh main chứa bản tĩnh đã kiểm của HOVA MED cho địa chỉ hovamed.oanhquynh1406.workers.dev. Bản thử 264 mục dùng noindex và tắt đo lường.
+Gói tĩnh 252 mục phục vụ bản thử tại hovamed.oanhquynh1406.workers.dev và hovamed.vn. Cả hai địa chỉ dùng noindex. Người dùng có thể thử mẫu tin nhắn theo sản phẩm và sự kiện gọi, Zalo theo lựa chọn cookie.
 
-Workers Builds dùng thư mục gốc của repo, để trống lệnh build và dùng lệnh deploy mặc định của Wrangler. Tệp cấu hình chỉ trỏ đến site thử. Thay site bằng trọn bộ bản đã kiểm khi cập nhật.
+Workers Builds dùng thư mục gốc và lệnh deploy mặc định của Wrangler.
